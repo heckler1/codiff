@@ -1,0 +1,23 @@
+core/App.css
+  s_7bf3dda67e3ac3::t_c431e471beb213 2183,2186,2188,2193-2200,2201,2203-2204,2212
+core/__tests__/ReadOnlyMarkdownView.test.tsx
+  s_7bf3dda67e3ac3::t_70cfbb5fc3d53a 5,7,26-35,39-81
+core/app/components/ReadOnlyMarkdownView.tsx
+  s_7bf3dda67e3ac3::t_7045abc870cc93 2-5,7,89-94,95,97-105,109-123,198-246,317-319,327-332,339
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "83a1110e151326a0bdc3281d978e7a3511fa644c",
+  "prompts": {},
+  "sessions": {
+    "s_7bf3dda67e3ac3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_7bf3dda67e3ac3",
+        "model": "unknown"
+      },
+      "human_author": "Stephen Heckler <sheckler@cloudflare.com>"
+    }
+  }
+}
